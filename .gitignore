@@ -1,0 +1,6 @@
+
+# Ignore dependencies and secrets
+node_modules/
+.env
+
+.DS_Store
